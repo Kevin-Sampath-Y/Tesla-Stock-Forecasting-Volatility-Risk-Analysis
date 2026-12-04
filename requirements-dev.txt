@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8.0
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.25
+# optional: only needed for `python -m src.download_data --source yfinance`
+# yfinance

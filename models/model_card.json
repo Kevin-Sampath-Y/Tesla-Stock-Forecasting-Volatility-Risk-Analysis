@@ -1,0 +1,66 @@
+{
+  "data": {
+    "rows": 4049,
+    "start": "2010-06-29",
+    "end": "2026-08-04",
+    "longest_gap_days": 5,
+    "zero_volume_days": 0,
+    "largest_daily_move": 0.23651784323461378,
+    "largest_move_date": "2020-09-08"
+  },
+  "arma_order": [
+    1,
+    0
+  ],
+  "best_params": {
+    "ridge": {
+      "1": {
+        "m__alpha": "10000"
+      },
+      "5": {
+        "m__alpha": "10000"
+      },
+      "21": {
+        "m__alpha": "10000"
+      }
+    },
+    "xgboost": {
+      "1": {
+        "m__max_depth": "1",
+        "m__n_estimators": "100"
+      },
+      "5": {
+        "m__max_depth": "1",
+        "m__n_estimators": "100"
+      },
+      "21": {
+        "m__max_depth": "1",
+        "m__n_estimators": "100"
+      }
+    },
+    "mlp": {
+      "1": {
+        "regressor__m__alpha": "10.0",
+        "regressor__m__hidden_layer_sizes": "(16, 8)"
+      },
+      "5": {
+        "regressor__m__alpha": "10.0",
+        "regressor__m__hidden_layer_sizes": "(16, 8)"
+      },
+      "21": {
+        "regressor__m__alpha": "10.0",
+        "regressor__m__hidden_layer_sizes": "(16, 8)"
+      }
+    }
+  },
+  "val_start": "2021-01-01",
+  "test_start": "2023-08-01",
+  "horizons": [
+    1,
+    5,
+    21
+  ],
+  "refit_every": 21,
+  "cost_bps": 10,
+  "vol_target_annual": 0.6124578879532323
+}

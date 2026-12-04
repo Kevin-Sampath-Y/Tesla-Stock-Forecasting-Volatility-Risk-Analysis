@@ -1,0 +1,9 @@
+test,series,statistic,p_value,reading
+ADF (H0: unit root),log price,-0.5353603779663767,0.8849295042298175,"cannot reject -> non-stationary: model returns, not prices"
+ADF (H0: unit root),log returns,-57.5186420189187,0.0,rejected -> stationary
+KPSS (H0: stationary),log price,7.644644792393569,0.01,rejected -> non-stationary
+KPSS (H0: stationary),log returns,0.07307342923514736,0.1,not rejected -> stationary
+Ljung-Box lag 10 (H0: no autocorrelation),returns,7.221622596903553,0.7043698580723483,little linear predictability
+Ljung-Box lag 10 (H0: none),squared returns,277.1166917782696,1.0563845186631554e-53,volatility clusters -> GARCH is justified
+Engle ARCH-LM lag 10 (H0: no ARCH),returns,166.33709532595708,1.5889869794110495e-30,ARCH effects present
+Jarque-Bera (H0: normal),returns,3319.15372079567,0.0,fat tails -> avoid plain normal intervals

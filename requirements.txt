@@ -1,0 +1,11 @@
+# Runtime + app (this is the file Streamlit Cloud reads). Minimum versions; see constraints-tested.txt for the exact versions used to build the results.
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.3
+statsmodels>=0.14
+arch>=7.0
+xgboost>=2.0
+matplotlib>=3.8
+plotly>=5.18
+streamlit>=1.35
