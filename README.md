@@ -2,7 +2,7 @@
 
 **Can machine learning predict Tesla's stock price? Short answer: no, and this project proves it properly. What *can* be forecast is volatility and tail risk, and the models for that work.**
 
-> 🔴 **Live app:** _add your Streamlit link here_  ·  📓 [Notebook walkthrough](notebooks/01_tsla_forecasting_walkthrough.ipynb)  ·  ⚠️ Educational project, not financial advice.
+> 🔴 **Live app:** https://tesla-stock-forecasting-volatility-risk-analysis.streamlit.app/   ·  📓 [Notebook walkthrough](notebooks/01_tsla_forecasting_walkthrough.ipynb)  ·  ⚠️ Educational project, not financial advice.
 
 I compared seven forecasting models (naive random walk, drift, ARIMA, Ridge, XGBoost, a neural net, and an ensemble) on 16 years of daily TSLA data using **walk-forward validation** with three completely untouched test years, then built volatility, Value-at-Risk and prediction-interval models on top, and finally back-tested trading on the forecasts.
 
